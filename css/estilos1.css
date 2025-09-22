@@ -1,0 +1,11 @@
+.boton{
+  background-color: beige;
+  color:aqua;
+  padding: 1rem;
+  font-family: 'Times New Roman', Times, serif;
+  border: 0.5px solid blue;
+}
+
+.boton:hover{
+  background-color: aquamarine;
+}
